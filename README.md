@@ -25,30 +25,20 @@
 ---
 
 ## 项目结构
-￼
-￼
 wordfishing/
-├── main.py # 游戏主入口，状态管理
-├── hook.py # 钩子类（摆动、伸出、收回、碰撞）
-├── stone.py # 第一关石头管理
-├── poem.py # 第二关诗词管理
-├── shop.py # 商店系统
-├── inventory.py # 道具库存管理
-├── character_status.py # 角色血条与头像
-├── button.py # UI 按钮组件
-├── settings.py # 全局配置（颜色、关卡数据、偏旁库、诗词库）
-└── assets/ # 美术资源目录（待美工填充）
-├── images/
-├── sounds/
-└── fonts/
-text
-￼
-￼
-复制
-￼
-￼
-下载
----
+├── main.py                 # 游戏主入口，状态管理
+├── hook.py                 # 钩子类（摆动、伸出、收回、碰撞）
+├── stone.py                # 第一关石头管理
+├── poem.py                 # 第二关诗词管理
+├── shop.py                 # 商店系统
+├── inventory.py            # 道具库存管理
+├── character_status.py     # 角色血条与头像
+├── button.py               # UI 按钮组件
+├── settings.py             # 全局配置（颜色、关卡数据、偏旁库、诗词库）
+└── assets/                 # 美术资源目录（待美工填充）
+    ├── images/
+    ├── sounds/
+    └── fonts/
 
 ## 操作说明
 
